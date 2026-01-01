@@ -1,0 +1,58 @@
+# -----------------
+# Python bytecode
+# -----------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -----------------
+# Virtual environments
+# -----------------
+venv/
+.env/
+.venv/
+env/
+chatbot/          # your venv is named "chatbot", ignore it
+
+# -----------------
+# Environment & secrets
+# -----------------
+.env
+.env.*            # e.g. .env.local, .env.dev, etc.
+
+# -----------------
+# Build / packaging
+# -----------------
+build/
+dist/
+*.egg-info/
+*.egg
+
+# -----------------
+# IDE / editor files
+# -----------------
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# -----------------
+# Testing / tools
+# -----------------
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# -----------------
+# Streamlit
+# -----------------
+.streamlit/secrets.toml   # never commit secrets
+# (we usually DO commit .streamlit/config.toml, so it's not ignored)
